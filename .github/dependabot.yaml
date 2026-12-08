@@ -12,6 +12,11 @@ updates:
       - "dependencies"
       - "Android"
     open-pull-requests-limit: 4
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "github-actions"
     directory: "/"
