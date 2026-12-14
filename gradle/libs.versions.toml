@@ -5,7 +5,7 @@ agp = "9.4.1"
 kover = "0.9.11"
 atomicfu = "0.33.0"
 mavenPublish = "0.37.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 # Tracker/logger extensions
 firebaseCore = "21.1.1"
